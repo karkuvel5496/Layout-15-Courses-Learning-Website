@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>COURSES SECTION</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+}
+
+.navbar {
+    background: #fff;
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-weight: bold;
+    color: #2aa36b;
+    font-size: 22px;
+}
+
+.search-box input {
+    padding: 8px 15px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    width: 250px;
+}
+
+.menu a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #333;
+}
+
+.menu button {
+    padding: 8px 15px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+.login {
+    background: #2aa36b;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.signup {
+    background: #2aa36b;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    
+}
+
+.explore {
+  font-family: Arial, sans-serif;
+  padding: 40px;
+}
+
+.subtext {
+  color: gray;
+  margin-bottom: 15px;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.filters button {
+  border: 1px solid #ccc;
+  padding: 6px 14px;
+  border-radius: 20px;
+  background: white;
+  cursor: pointer;
+}
+
+.filters .active {
+  background: #0a66c2;
+  color: white;
+}
+
+.roles {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.role-card {
+  border: 1px solid #ddd;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+.role-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: contain;
+}
+
+.salary {
+  font-weight: bold;
+}
+
+.jobs {
+  font-size: 13px;
+  color: gray;
+}
+
+.cred {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.role-card span {
+  color: #0a66c2;
+  font-size: 13px;
+}
+
+.show-more {
+  margin: 30px auto;
+  display: block;
+  background: #1f7a45;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* CTA */
+.cta {
+  background: #2ecc71;
+  padding: 30px;
+  border-radius: 10px;
+  margin: 40px 0;
+  text-align: center;
+}
+
+.cta-btns {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.cta-btns button {
+  padding: 8px 14px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Resources */
+.res-title {
+  margin: 30px 0 15px;
+}
+
+.resources {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.res-card {
+  background: #1f7a45;
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.res-card small {
+  opacity: 0.8;
+}
+
+.footer {
+  background: #1b7f45;
+  padding: 50px 60px;
+  display: flex;
+  gap: 60px;
+  flex-wrap: wrap;
+  font-family: Arial, sans-serif;
+}
+
+.footer-col h4 {
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.footer-col a {
+  display: block;
+  color: #e0f2e9;
+  text-decoration: none;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.footer-col a:hover {
+  text-decoration: underline;
+}
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <div class="logo">Webwave</div>
+
+    <div class="search-box">
+        <input type="text" placeholder="Search courses">
+    </div>
+
+    <div class="menu">
+        <a href="home.html">Home</a>
+        <a style="color: blue;" href="courses.html">Courses</a>
+        <a href="live.html">Live Learning</a>
+        <a href="plans.html">Plans & Pricing</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a class="login" href="login.html">Log in</a>
+        <a class="signup" href="signup.html">Sign Up</a>
+    </div>
+</div>
+
+<div class="explore">
+
+  <h2>Explore roles</h2>
+  <p class="subtext">Advance in your career with recognized credentials across levels.</p>
+
+  <div class="filters">
+    <button class="active">Beginner</button>
+    <button>AI</button>
+    <button>Business</button>
+    <button>Sales & Marketing</button>
+    <button>Data Analytics</button>
+    <button>Data Science</button>
+    <button>Healthcare</button>
+  </div>
+
+  <div class="roles">
+
+    <a style="text-decoration: none; color: black;" href="data.html"><div class="role-card">
+      <img src="c1.png">
+      <h3>Data Analyst</h3>
+      <p>A Data Analyst collects, cleans, and interprets data to provide actionable insights. they used tools like Excel SQL 
+        and Table to analyze trends and help Business make data driven decisions
+      </p> <br>
+      <h3>if you like</h3>
+      <p>Analyzing data to find insights creating reports and visualizations and working with spreadsheets and database this role is for you</p>
+      <p class="salary">₹30,502 median salary</p>
+      <p class="jobs">23,576 jobs available</p>
+      <p class="cred">Credentials</p>
+      <span>IBM data analyst</span>
+    </div></a>
+
+    <div class="role-card">
+      <img src="c2.png">
+      <h3>Project Manager</h3>
+      <p>A Project Manager plans, coordinates, and delivers projects on time and within budjet They manage resources risks and 
+        stakeholder communication  to ensure sucessful projects outcomes
+      </p><br>
+      <h3>if you like</h3>
+      <p>Analyzing data to find insights creating reports and visualizations and working with spreadsheets and database this role is for you</p>
+      <p class="salary">₹30,502 median salary</p>
+      <p class="jobs">23,576 jobs available</p>
+      <p class="cred">Credentials</p>
+      <span>Google project management</span>
+    </div>
+
+    <div class="role-card">
+      <img src="h5.png">
+      <h3>Graphic Designer</h3>
+      <p>Graphic Designers create visual concepts to communicate ideas.A Project Manager plans, coordinates, and delivers projects on time and within budjet They manage resources risks and 
+        stakeholder communication  to ensure sucessful projects outcomes</p><br>
+      <h3>if you like</h3>
+      <p>Analyzing data to find insights creating reports and visualizations and working with spreadsheets and database this role is for you</p>
+      <p class="salary">₹30,502 median salary</p>
+      <p class="jobs">23,576 jobs available</p>
+      <p class="cred">Credentials</p>
+      <span>Adobe graphic designer</span>
+    </div>
+
+    <div class="role-card">
+      <img src="c4.png">
+      <h3>Data Scientist</h3>
+      <p>Analyze large datasets using statistics and machine learning.A Project Manager plans, coordinates, and delivers projects on time and within budjet They manage resources risks and 
+        stakeholder communication  to ensure sucessful projects outcomes</p><br>
+      <h3>if you like</h3>
+      <p>Analyzing data to find insights creating reports and visualizations and working with spreadsheets and database this role is for you</p>
+      <p class="salary">₹30,502 median salary</p>
+      <p class="jobs">23,576 jobs available</p>
+      <p class="cred">Credentials</p>
+      <span>IBM data science</span>
+    </div>
+
+    <div class="role-card">
+      <img src="c5.png">
+      <h3>Digital Marketing Specialist</h3>
+      <p>Create and manage online campaigns to drive engagement.A Project Manager plans, coordinates, and delivers projects on time and within budjet They manage resources risks and 
+        stakeholder communication  to ensure sucessful projects outcomes</p><br>
+      <h3>if you like</h3>
+      <p>Analyzing data to find insights creating reports and visualizations and working with spreadsheets and database this role is for you</p>
+      <p class="salary">₹30,502 median salary</p>
+      <p class="jobs">23,576 jobs available</p>
+      <p class="cred">Credentials</p>
+      <span>Google digital marketing</span>
+    </div>
+
+    <div class="role-card">
+      <img src="h5.png">
+      <h3>Machine Learning Engineer</h3>
+      <p>Build and optimize machine learning models.A Project Manager plans, coordinates, and delivers projects on time and within budjet They manage resources risks and 
+        stakeholder communication  to ensure sucessful projects outcomes</p><br>
+      <h3>if you like</h3>
+      <p>Analyzing data to find insights creating reports and visualizations and working with spreadsheets and database this role is for you</p>
+      <p class="salary">₹30,502 median salary</p>
+      <p class="jobs">23,576 jobs available</p>
+      <p class="cred">Credentials</p>
+      <span>Machine learning</span>
+    </div>
+
+  </div>
+
+  <button class="show-more">Show More</button>
+
+  <div class="cta">
+    <h3>What brings you to webwave today?</h3>
+    <div class="cta-btns">
+      <button>Start my career</button>
+      <button>Change my career</button>
+      <button>Grow in my current role</button>
+      <button>Explore topics outside of work</button>
+    </div>
+        </div>
+
+  <h3 class="res-title">Career resources</h3>
+
+  <div class="filters">
+    <button class="active">General</button>
+    <button>skills</button>
+    <button>Career Advice</button>
+    <button>Career path planning</button>
+  </div>
+
+  <div class="resources">
+    <div class="res-card">
+      <h4>What Does a Data Analyst Do?</h4>
+      <p>A data analyst gathers, cleans, and studies data.</p>
+      <small>May 11, 2025</small>
+    </div>
+
+    <div class="res-card">
+      <h4>What is a Project Manager?</h4>
+      <p>Learn key skills and career paths.</p>
+      <small>May 11, 2025</small>
+    </div>
+
+    <div class="res-card">
+      <h4>What Does a Web Developer Do?</h4>
+      <p>Understand roles, skills, and tools.</p>
+      <small>May 11, 2025</small>
+    </div>
+
+    <div class="res-card">
+      <h4>What Does a UX Designer Do?</h4>
+      <p>Learn UX fundamentals and responsibilities.</p>
+      <small>May 11, 2025</small>
+    </div>
+  </div>
+
+  <button class="show-more" style="background: blue;">Show More</button>
+
+</div>
+
+
+<div class="footer">
+
+  <div class="footer-col">
+    <h4>About</h4>
+    <a href="#">About us</a>
+    <a href="#">Careers</a>
+    <a href="#">Contact us</a>
+    <a href="#">Blog</a>
+    <a href="#">Investors</a>
+  </div>
+
+  <div class="footer-col">
+    <h4>In-Demand careers</h4>
+    <a href="#">Data Scientist</a>
+    <a href="#">Full Stack Web Developer</a>
+    <a href="#">Cloud Engineer</a>
+    <a href="#">Project Manager</a>
+    <a href="#">Game Developer</a>
+    <a href="#">See all Career Accelerators</a>
+  </div>
+
+  <div class="footer-col">
+    <h4>Subjects</h4>
+    <a href="#">AI</a>
+    <a href="#">Cloud computing</a>
+    <a href="#">Code foundations</a>
+    <a href="#">Computer science</a>
+    <a href="#">Cybersecurity</a>
+    <a href="#">Data analytics</a>
+    <a href="#">Data science</a>
+    <a href="#">Data visualization</a>
+    <a href="#">Developer tools</a>
+    <a href="#">DevOps</a>
+    <a href="#">Game development</a>
+    <a href="#">IT</a>
+    <a href="#">Machine learning</a>
+    <a href="#">Math</a>
+    <a href="#">Mobile development</a>
+    <a href="#">Web design</a>
+    <a href="#">Web development</a>
+  </div>
+
+  <div class="footer-col">
+    <h4>Discover Webwave</h4>
+    <a href="#">Get the app</a>
+    <a href="#">Teach on webwave</a>
+    <a href="#">Plans and Pricing</a>
+    <a href="#">Affiliate</a>
+    <a href="#">Help and Support</a>
+  </div>
+
+  <div class="footer-col">
+    <h4>Legal & Accessibility</h4>
+    <a href="#">Accessibility statement</a>
+    <a href="#">Privacy policy</a>
+    <a href="#">Sitemap</a>
+    <a href="#">Terms</a>
+  </div>
+
+</div>
+
+</body>
+</html>

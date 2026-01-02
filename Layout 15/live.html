@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>LIVE & LEARNINGS SECTION</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+}
+
+.navbar {
+    background: #fff;
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-weight: bold;
+    color: #2aa36b;
+    font-size: 22px;
+}
+
+.search-box input {
+    padding: 8px 15px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    width: 250px;
+}
+
+.menu a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #333;
+}
+
+.menu button {
+    padding: 8px 15px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+.login {
+    background: #2aa36b;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.signup {
+    background: #2aa36b;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    
+}
+
+* {
+  font-family: Arial, sans-serif;
+}
+
+.top-title {
+  margin: 20px;
+}
+
+.trend-title {
+  background: #1f7a45;
+  color: white;
+  padding: 12px;
+  border-radius: 20px;
+  text-align: center;
+  margin: 10px;
+  font-weight: bold;
+}
+
+.trend-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+.trend-card {
+  border: 1px solid #ccc;
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+}
+
+.trend-card img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+}
+
+.price {
+  font-weight: bold;
+}
+
+.seat {
+  font-size: 13px;
+  color: gray;
+}
+
+.trend-card button {
+  background: #1f7a45;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* PROFESSIONAL */
+.pro-section {
+  background: #0b5fa5;
+  padding: 30px;
+  color: white;
+}
+
+.pro-head {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.pro-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.pro-card {
+  background: white;
+  color: black;
+  border-radius: 15px;
+  padding: 15px;
+}
+
+.pro-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.date {
+  font-size: 13px;
+  margin: 8px 0;
+}
+
+.pro-card button {
+  background: #1f7a45;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+}
+.cta-box {
+  background: #2ecc71;
+  padding: 30px;
+  text-align: center;
+  margin-top: 40px;
+  border-radius: 10px;
+}
+
+.cta-btns {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.cta-btns button {
+  padding: 8px 14px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+}
+
+.footer {
+  background: #1b7f45;
+  padding: 50px 60px;
+  display: flex;
+  gap: 60px;
+  flex-wrap: wrap;
+  font-family: Arial, sans-serif;
+}
+
+.footer-col h4 {
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.footer-col a {
+  display: block;
+  color: #e0f2e9;
+  text-decoration: none;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.footer-col a:hover {
+  text-decoration: underline;
+}
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <div class="logo">Webwave</div>
+
+    <div class="search-box">
+        <input type="text" placeholder="Search courses">
+    </div>
+
+    <div class="menu">
+        <a href="home.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a style="color: blue;" href="live.html">Live Learning</a>
+        <a href="plans.html">Plans & Pricing</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a class="login" href="login.html">Log in</a>
+        <a class="signup" href="signup.html">Sign Up</a>
+    </div>
+</div>
+
+<h3 class="top-title">Live online classes – Book your seat now</h3>
+<div class="trend-title">Trending skills</div>
+
+<div class="trend-grid">
+
+  <div class="trend-card">
+    <img src="l1.png">
+    <h4>Python 45 Days programme</h4>
+    <p>Dr. A.V Prabhu</p>
+    <p>45 days live class</p>
+    <p class="price">Just ₹3000 only</p>
+    <p class="seat">Limited seats available</p>
+    <button>Book Now</button>
+  </div>
+
+  <div class="trend-card">
+    <img src="l2.png">
+    <h4>Data analytics</h4>
+    <p>Dr. S.V Anu</p>
+    <p>90 days live class</p>
+    <p class="price">Just ₹6000 only</p>
+    <p class="seat">5 seats available</p>
+    <button>Book Now</button>
+  </div>
+
+  <div class="trend-card">
+    <img src="l3.jpg">
+    <h4>Data Science</h4>
+    <p>Dr. S.V Anu</p>
+    <p>90 days live class</p>
+    <p class="price">Just ₹6000 only</p>
+    <p class="seat">5 seats available</p>
+    <button>Book Now</button>
+  </div>
+
+  <div class="trend-card">
+    <img src="l4.jpg">
+    <h4>AI 100 days programme</h4>
+    <p>Dr. A.V Prabhu</p>
+    <p>100 days live class</p>
+    <p class="price">Just ₹20000 only</p>
+    <p class="seat">3 seats available</p>
+    <button>Book Now</button>
+  </div>
+
+   <div class="trend-card">
+    <img src="c1.png">
+    <h4>Python 45 Days programme</h4>
+    <p>Dr. A.V Prabhu</p>
+    <p>45 days live class</p>
+    <p class="price">Just ₹3000 only</p>
+    <p class="seat">Limited seats available</p>
+    <button>Book Now</button>
+  </div>
+
+  <div class="trend-card">
+    <img src="c2.png">
+    <h4>Data analytics</h4>
+    <p>Dr. S.V Anu</p>
+    <p>90 days live class</p>
+    <p class="price">Just ₹6000 only</p>
+    <p class="seat">5 seats available</p>
+    <button>Book Now</button>
+  </div>
+
+  <div class="trend-card">
+    <img src="c4.png">
+    <h4>Data Science</h4>
+    <p>Dr. S.V Anu</p>
+    <p>90 days live class</p>
+    <p class="price">Just ₹6000 only</p>
+    <p class="seat">5 seats available</p>
+    <button>Book Now</button>
+  </div>
+
+  <div class="trend-card">
+    <img src="c2.png">
+    <h4>AI 100 days programme</h4>
+    <p>Dr. A.V Prabhu</p>
+    <p>100 days live class</p>
+    <p class="price">Just ₹20000 only</p>
+    <p class="seat">3 seats available</p>
+    <button>Book Now</button>
+  </div>
+
+</div>
+
+<div class="pro-section">
+  <div class="pro-head">
+    <h3>Professional Certificate Training</h3>
+    <span>View More</span>
+  </div>
+
+  <div class="pro-grid">
+    <div class="pro-card">
+      <img src="cor1.jpg">
+      <h4>Business</h4>
+      <p>Developing and selling online courses.</p>
+      <p class="date">Starts on 20th July</p>
+      <button>Book Now</button>
+    </div>
+
+    <div class="pro-card">
+      <img src="cor2.jpg">
+      <h4>Computer Science</h4>
+      <p>Learning to code using Python & JS.</p>
+      <p class="date">Starts on 21th July</p>
+      <button>Book Now</button>
+    </div>
+
+    <div class="pro-card">
+      <img src="cor3.png">
+      <h4>Data Science</h4>
+      <p>Create customized learning paths.</p>
+      <p class="date">Starts on 28th July</p>
+      <button>Book Now</button>
+    </div>
+
+    <div class="pro-card">
+      <img src="cor4.jpg">
+      <h4>Information Technology</h4>
+      <p>Covers hardware, software & networking.</p>
+      <p class="date">Starts on 5th August</p>
+      <button>Book Now</button>
+    </div>
+  </div>
+</div>
+
+<div class="cta-box">
+  <h3>What brings you to webwave today?</h3>
+  <div class="cta-btns">
+    <button>Start my career</button>
+    <button>Change my career</button>
+    <button>Grow in my current role</button>
+    <button>Explore topics outside of work</button>
+  </div>
+</div> <br><br>
+
+<div class="footer">
+
+  <div class="footer-col">
+    <h4>About</h4>
+    <a href="#">About us</a>
+    <a href="#">Careers</a>
+    <a href="#">Contact us</a>
+    <a href="#">Blog</a>
+    <a href="#">Investors</a>
+  </div>
+
+  <div class="footer-col">
+    <h4>In-Demand careers</h4>
+    <a href="#">Data Scientist</a>
+    <a href="#">Full Stack Web Developer</a>
+    <a href="#">Cloud Engineer</a>
+    <a href="#">Project Manager</a>
+    <a href="#">Game Developer</a>
+    <a href="#">See all Career Accelerators</a>
+  </div>
+
+  <div class="footer-col">
+    <h4>Subjects</h4>
+    <a href="#">AI</a>
+    <a href="#">Cloud computing</a>
+    <a href="#">Code foundations</a>
+    <a href="#">Computer science</a>
+    <a href="#">Cybersecurity</a>
+    <a href="#">Data analytics</a>
+    <a href="#">Data science</a>
+    <a href="#">Data visualization</a>
+    <a href="#">Developer tools</a>
+    <a href="#">DevOps</a>
+    <a href="#">Game development</a>
+    <a href="#">IT</a>
+    <a href="#">Machine learning</a>
+    <a href="#">Math</a>
+    <a href="#">Mobile development</a>
+    <a href="#">Web design</a>
+    <a href="#">Web development</a>
+  </div>
+
+  <div class="footer-col">
+    <h4>Discover Webwave</h4>
+    <a href="#">Get the app</a>
+    <a href="#">Teach on webwave</a>
+    <a href="#">Plans and Pricing</a>
+    <a href="#">Affiliate</a>
+    <a href="#">Help and Support</a>
+  </div>
+
+  <div class="footer-col">
+    <h4>Legal & Accessibility</h4>
+    <a href="#">Accessibility statement</a>
+    <a href="#">Privacy policy</a>
+    <a href="#">Sitemap</a>
+    <a href="#">Terms</a>
+  </div>
+
+</div>
+
+</body>
+</html>
